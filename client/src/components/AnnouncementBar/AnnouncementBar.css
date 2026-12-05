@@ -1,0 +1,9 @@
+.announcement-bar {
+    background-color: #2e2227;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 0.6px;
+}
