@@ -1,0 +1,25 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ddd8da;
+    padding: 10px 20px;
+}
+.logo-text{
+    color: #2e2227;
+    font-weight: bold;
+    letter-spacing: 0.6px;
+    font-size: 24px;
+    padding: 5px;
+    margin:2px;
+    text-align:left;
+}
+
+.nav-links {
+    text-decoration: none;
+    color: #2e2227;
+    display: flex;
+    gap: 15px;
+    
+    
+}
