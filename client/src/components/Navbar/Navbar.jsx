@@ -5,6 +5,7 @@ function Navbar() {
         <nav className="navbar">
             <div className="logo">
                 <h1 className="logo-text">THE BLUSH EDIT</h1>
+                <p className="tagline">CLOTHES · ACCESSORIES · LITTLE JOYS</p>
             </div>
             <div className="nav-links">
                 <a href="#">NEW IN</a>
@@ -12,11 +13,12 @@ function Navbar() {
                 <a href="#">ACCESSORIES</a>
                 <a href="#">SALE</a>
             </div>
-            <div className="search-bar">
-                <textarea className="search-input" placeholder="Search Products"></textarea>
-                <button className="search-button">Search</button>
-            </div>
-            <div className ="cart-icon">
+            <div className="actions">
+                <input
+                    type="search"
+                    className="search-input"
+                    placeholder="Search Products"
+                />
                 <button className="cart-button">Cart</button>
             </div>
         </nav>
