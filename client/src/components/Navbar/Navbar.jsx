@@ -1,4 +1,5 @@
 import './Navbar.css';
+import { ShoppingBag } from "lucide-react";
 
 function Navbar() {
     return (
@@ -19,10 +20,13 @@ function Navbar() {
                     className="search-input"
                     placeholder="Search Products"
                 />
-                <button className="cart-button">Cart</button>
+                <button className="cart-button">
+                    <ShoppingBag size={20} />
+                    <span>Cart</span>
+                    </button>
             </div>
         </nav>
-    )
+    );
 }
 
 export default Navbar;
