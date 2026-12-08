@@ -2,22 +2,20 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 50px;
     background-color: #F0F2F0;
-    padding: 40px;
-    gap: 30px;
-    min-height: 50vh;
+    min-height: 500px;
 }
 
 .hero-content {
-    .hero-content {
+    padding: 40px 60px;
     display: flex;
+    flex:1;
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    gap: 15px;
+    
 }
-}
+
 
 .hero-label {
     font-size: 14px;
@@ -38,9 +36,10 @@
 }
 
 .hero-image {
-    flex: 1;
+    width: 50%;
+    flex:1;
+    height: 100%;
     overflow: hidden;
-    border-radius: 1px;
 }
 
 .hero-image img {
@@ -78,5 +77,12 @@
 
     .hero-image {
         width: 100%;
+        height:350px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
     }
 }

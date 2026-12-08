@@ -16,6 +16,7 @@ body {
     padding: 10px 30px;
     border-bottom: 1px solid #ccc;
 }
+
 .logo-text {
     color: #000C40 !important;
     font-weight: bold;
@@ -62,7 +63,7 @@ body {
 } */
 .actions button {
     font-size: 15px;
-    border: 1px solid ##C9D6FF ;
+    border: 1px solid #C9D6FF ;
     background-color: #C9D6FF;
     color: #ffffff;
     border-radius: 10px;
@@ -96,4 +97,20 @@ body {
     display: flex;
     align-items: center;
     gap: 8px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+        
+    }
+
+    .nav-links {
+        display:none;
+    }
+
+    .actions{
+        font-size: 40px;
+    }
 }

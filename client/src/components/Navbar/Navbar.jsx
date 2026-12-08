@@ -1,7 +1,9 @@
 import './Navbar.css';
-import { ShoppingBag } from "lucide-react";
+import { ShoppingBag, Menu } from "lucide-react";
+import { useState } from 'react';
 
 function Navbar() {
+    const [ menuOpen, setMenuOpen] = useState(false);
     return (
         <nav className="navbar">
             <div className="logo">
@@ -21,10 +23,25 @@ function Navbar() {
                     placeholder="Search Products"
                 />
                 <button className="cart-button">
-                    <ShoppingBag size={20} />
+                    <ShoppingBag size={20}/>
                     <span>Cart</span>
                     </button>
             </div>
+            <div className="menu-toggle">
+                <button onClick={() => setMenuOpen(!menuOpen)}>
+                   <Menu size={20}/>
+                </button>
+            </div>
+
+            {menuOpen && (
+                <div className="mobile-nav-links">
+                    <a href="#">NEW IN</a>
+                    <a href="#">CLOTHING</a>
+                    <a href="#">ACCESSORIES</a>
+                    <a href="#">SALE</a>
+                </div>
+            )}
+            
         </nav>
     );
 }
