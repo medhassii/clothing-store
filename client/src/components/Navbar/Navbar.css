@@ -8,7 +8,7 @@ body {
 }
 
 .navbar {
-    max-height: 80px;
+    min-height: 80px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -99,11 +99,26 @@ body {
     gap: 8px;
 }
 
+.menu-toggle {
+    display: none;
+}
+
+.mobile-nav-links{
+    display:none;
+}
+
 @media (max-width: 768px) {
     .navbar {
-        flex-direction: column;
+        position: relative;
+        flex-direction: row;
         padding: 20px;
+        width: 100%;
         
+    }
+
+    .logo-text {
+        
+        font-size: 20px;
     }
 
     .nav-links {
@@ -111,6 +126,32 @@ body {
     }
 
     .actions{
-        font-size: 40px;
+        display:none;
+    }
+    .menu-toggle{
+        display:block;
+    }
+    .mobile-nav-links{
+        display: flex;
+        flex-direction: column;
+        align-items:end;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        background-color: #F0F2F0;
+        padding: 20px;
+        z-index: 10;
+        border-top: 1px solid #ccc;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    .mobile-nav-links a{
+        text-decoration: none;
+        color: #000C40;
+        font-size: 15px;
+        font-weight: bold;
+        letter-spacing: 1px;
     }
 }
