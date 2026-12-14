@@ -6,6 +6,7 @@ function Navbar() {
     const [ menuOpen, setMenuOpen] = useState(false);
     const [cartOpen, setCartOpen] = useState(false);
     const [searchOpen, setSearchOpen] = useState(false);
+    const [searchTerm, setSearchTerm] = useState('');
     return (
         
         <nav className="navbar">
@@ -89,7 +90,10 @@ function Navbar() {
                         type="search"
                         className="search-field"
                         placeholder="Search products..."
+                        value={searchTerm}
+                        onChange={(event) => setSearchTerm(event.target.value)}
                     />
+                    <p>You searched for: {searchTerm}</p>
 
                     <p>Find your favourite styles.</p>
                 </div>
